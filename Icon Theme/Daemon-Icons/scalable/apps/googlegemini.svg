@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="48"
+   height="48"
+   viewBox="0 0 12.7 12.7"
+   version="1.1"
+   id="svg4"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs8">
+    <style
+       id="current-color-scheme"
+       type="text/css">
+      .ColorScheme-Highlight { color:#5DF4FE; }
+    </style>
+  </defs>
+  <path
+     class="ColorScheme-Highlight"
+     style="fill:#5df4fe;fill-rule:evenodd"
+     d="M 6.35,0.06 A 6.29,6.29 0 0 1 6.35,12.64 A 6.29,6.29 0 0 1 6.35,0.06 Z M 6.35,0.95 A 5.4,5.4 0 0 1 6.35,11.75 A 5.4,5.4 0 0 1 6.35,0.95 Z"
+     id="ring" />
+  <g
+     id="glyph"
+     transform="translate(1.90000,1.90000) scale(0.370833)">
+    <path d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81" style="fill:#5df4fe;fill-opacity:1" id="glyph0"/>
+  </g>
+</svg>
