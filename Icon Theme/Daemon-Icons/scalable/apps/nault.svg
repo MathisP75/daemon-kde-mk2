@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="48"
+   height="48"
+   viewBox="0 0 12.7 12.7"
+   version="1.1"
+   id="svg4"
+   xmlns="http://www.w3.org/2000/svg">
+  <!-- Nault, a wallet for Nano (XNO) -->
+  <defs
+     id="defs8"><style
+       id="current-color-scheme"
+       type="text/css">
+      .ColorScheme-Highlight {
+        color:#5DF4FE;
+      }
+  </style></defs>
+  <path
+     class="ColorScheme-Highlight"
+     style="fill:#5df4fe"
+     d="M 24,0 C 10.745166,0 0,10.745166 0,24 0,37.254834 10.745166,48 24,48 37.254834,48 48,37.254834 48,24 48,10.745166 37.254834,0 24,0 Z m 0,3 C 35.59798,3 45,12.40202 45,24 45,35.59798 35.59798,45 24,45 12.40202,45 3,35.59798 3,24 3,12.40202 12.40202,3 24,3 Z"
+     transform="scale(0.26458333)"
+     id="path817" />
+  <g
+     id="layer1"
+     transform="scale(0.26458333)"
+     class="ColorScheme-Highlight"
+     style="fill:#5df4fe">
+    <path
+       id="path1"
+       d="M 21.0341,13.3107 A 3.6489 3.6489 0 0 0 26.9659,13.3107 A 5.5352 5.5352 0 1 1 34.6893,21.0341 A 3.6489 3.6489 0 0 0 34.6893,26.9659 A 5.5352 5.5352 0 1 1 28.2404,26.9659 A 3.6489 3.6489 0 0 0 28.2404,21.0341 A 5.5352 5.5352 0 0 1 26.9659,19.7596 A 3.6489 3.6489 0 0 0 21.0341,19.7596 A 5.5352 5.5352 0 1 1 21.0341,13.3107 Z" />
+    <circle
+       id="circle1"
+       cx="16.5352"
+       cy="31.4648"
+       r="5.5352"
+       style="fill-opacity:0.6" />
+  </g>
+</svg>
